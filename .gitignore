@@ -1,0 +1,25 @@
+.DS_Store
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+coverage/
+
+# Xcode / Swift build output
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Local editor state
+.vscode/
+.idea/

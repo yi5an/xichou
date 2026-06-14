@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>喜筹 iOS UI 原型图</title>
+    <meta
+      name="description"
+      content="喜筹 Wedding OS iOS UI 原型图，覆盖首页、计划、社区 Fork、AI 择日等核心页面。"
+    />
+    <style>
+      :root {
+        --bg: #f8efe8;
+        --paper: rgba(255, 252, 248, 0.78);
+        --paper-strong: #fffaf6;
+        --ink: #30231f;
+        --muted: #7b655c;
+        --accent: #b9634d;
+        --accent-deep: #874335;
+        --sage: #7d8e68;
+        --gold: #b7904b;
+        --line: rgba(104, 70, 55, 0.14);
+        --shadow: 0 24px 70px rgba(94, 56, 39, 0.16);
+        --radius: 28px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        color: var(--ink);
+        font-family:
+          "Avenir Next",
+          "PingFang SC",
+          "Hiragino Sans GB",
+          "Microsoft YaHei",
+          sans-serif;
+        background:
+          radial-gradient(circle at 10% 5%, rgba(221, 170, 151, 0.65), transparent 28rem),
+          radial-gradient(circle at 92% 14%, rgba(125, 142, 104, 0.28), transparent 24rem),
+          radial-gradient(circle at 50% 88%, rgba(183, 144, 75, 0.18), transparent 30rem),
+          linear-gradient(135deg, #fff8f2 0%, var(--bg) 48%, #f5eadf 100%);
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .page {
+        width: min(1500px, calc(100% - 40px));
+        margin: 0 auto;
+        padding: 34px 0 56px;
+      }
+
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        margin-bottom: 28px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+
+      .mark {
+        width: 58px;
+        height: 58px;
+        display: grid;
+        place-items: center;
+        border-radius: 19px;
+        color: #fffaf6;
+        font-size: 28px;
+        font-weight: 800;
+        background: linear-gradient(135deg, var(--accent), #d48a72);
+        box-shadow: 0 18px 34px rgba(185, 99, 77, 0.24);
+      }
+
+      .eyebrow {
+        margin: 0 0 6px;
+        color: var(--accent-deep);
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+
+      h1,
+      h2 {
+        font-family: "Iowan Old Style", "Songti SC", "STSong", serif;
+        letter-spacing: -0.03em;
+      }
+
+      h1 {
+        font-size: clamp(30px, 4vw, 56px);
+        line-height: 1.05;
+      }
+
+      h2 {
+        font-size: clamp(26px, 3vw, 42px);
+        line-height: 1.12;
+      }
+
+      h3 {
+        font-size: 18px;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 12px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 0 18px;
+        border-radius: 999px;
+        border: 1px solid var(--line);
+        background: rgba(255, 255, 255, 0.62);
+        color: var(--muted);
+        font-weight: 700;
+        box-shadow: 0 12px 30px rgba(94, 56, 39, 0.08);
+      }
+
+      .button.primary {
+        border-color: transparent;
+        background: linear-gradient(135deg, var(--accent), var(--accent-deep));
+        color: #fff;
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 0.92fr) minmax(320px, 0.58fr);
+        gap: 24px;
+        align-items: stretch;
+        margin-bottom: 24px;
+      }
+
+      .panel {
+        border: 1px solid rgba(255, 255, 255, 0.72);
+        border-radius: var(--radius);
+        background: var(--paper);
+        box-shadow: var(--shadow);
+        backdrop-filter: blur(20px);
+      }
+
+      .hero-copy {
+        padding: clamp(28px, 4vw, 50px);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero-copy::after {
+        content: "";
+        position: absolute;
+        right: -70px;
+        bottom: -80px;
+        width: 240px;
+        height: 240px;
+        border-radius: 999px;
+        background: rgba(185, 99, 77, 0.12);
+      }
+
+      .hero-copy .summary {
+        max-width: 720px;
+        margin-top: 18px;
+        color: var(--muted);
+        font-size: 18px;
+        line-height: 1.72;
+      }
+
+      .hero-meta {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 22px;
+      }
+
+      .meta-card {
+        min-height: 110px;
+        padding: 18px;
+        border-radius: 22px;
+        background: var(--paper-strong);
+        border: 1px solid var(--line);
+      }
+
+      .meta-card strong {
+        display: block;
+        margin-top: 10px;
+        font-size: 26px;
+      }
+
+      .meta-card span {
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      .prototype-shell {
+        padding: 16px;
+        margin-bottom: 24px;
+        overflow: hidden;
+      }
+
+      .prototype-toolbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        padding: 16px 18px 18px;
+      }
+
+      .prototype-toolbar p {
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      .canvas {
+        overflow: auto;
+        border-radius: 24px;
+        border: 1px solid var(--line);
+        background:
+          linear-gradient(45deg, rgba(255, 255, 255, 0.42) 25%, transparent 25%),
+          linear-gradient(-45deg, rgba(255, 255, 255, 0.42) 25%, transparent 25%),
+          linear-gradient(45deg, transparent 75%, rgba(255, 255, 255, 0.42) 75%),
+          linear-gradient(-45deg, transparent 75%, rgba(255, 255, 255, 0.42) 75%);
+        background-size: 28px 28px;
+        background-position:
+          0 0,
+          0 14px,
+          14px -14px,
+          -14px 0;
+      }
+
+      .canvas img {
+        display: block;
+        width: 100%;
+        min-width: 1100px;
+        height: auto;
+      }
+
+      .flow-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .flow-card {
+        padding: 22px;
+        border-radius: 24px;
+        background: rgba(255, 250, 246, 0.84);
+        border: 1px solid var(--line);
+        box-shadow: 0 16px 42px rgba(94, 56, 39, 0.08);
+      }
+
+      .flow-card .index {
+        display: inline-grid;
+        width: 34px;
+        height: 34px;
+        place-items: center;
+        margin-bottom: 14px;
+        border-radius: 14px;
+        color: #fff;
+        font-weight: 800;
+        background: var(--accent);
+      }
+
+      .flow-card p {
+        margin-top: 10px;
+        color: var(--muted);
+        line-height: 1.68;
+      }
+
+      .notes {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+        margin-top: 24px;
+      }
+
+      .note-card {
+        padding: 24px;
+      }
+
+      .note-card ul {
+        margin: 16px 0 0;
+        padding-left: 20px;
+        color: var(--muted);
+        line-height: 1.9;
+      }
+
+      @media (max-width: 960px) {
+        .topbar,
+        .hero,
+        .notes {
+          grid-template-columns: 1fr;
+        }
+
+        .topbar {
+          display: grid;
+        }
+
+        .actions {
+          justify-content: flex-start;
+        }
+
+        .flow-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 620px) {
+        .page {
+          width: min(100% - 24px, 1500px);
+          padding-top: 18px;
+        }
+
+        .hero-meta,
+        .flow-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .prototype-toolbar {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header class="topbar">
+        <div class="brand">
+          <div class="mark" aria-hidden="true">囍</div>
+          <div>
+            <p class="eyebrow">Wedding OS Prototype</p>
+            <h1>喜筹 iOS UI 原型图</h1>
+          </div>
+        </div>
+        <nav class="actions" aria-label="原型操作">
+          <a class="button primary" href="./ui-prototype-ios.svg" target="_blank" rel="noreferrer">打开 SVG 原图</a>
+          <a class="button" href="./product-prototype.md">查看 ASCII 原型</a>
+          <a class="button" href="../ios/XichouApp.xcodeproj">打开 iOS 工程</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <article class="panel hero-copy">
+          <p class="eyebrow">产品方向</p>
+          <h2>以婚礼筹备计划为主线，用 AI、社区 Fork 和择日能力提升计划生成与执行效率。</h2>
+          <p class="summary">
+            这份 HTML 用于产品评审和视觉方向沟通。当前原型覆盖首页 AI 总控台、我的计划、社区模板 Fork、AI
+            择日四个核心场景，后续可以继续扩展登录、AI 创建计划、预算采购详情和我的页面。
+          </p>
+        </article>
+
+        <aside class="panel hero-meta" aria-label="原型摘要">
+          <div class="meta-card">
+            <span>核心页面</span>
+            <strong>4 屏</strong>
+          </div>
+          <div class="meta-card">
+            <span>产品主线</span>
+            <strong>计划</strong>
+          </div>
+          <div class="meta-card">
+            <span>关键增长</span>
+            <strong>Fork</strong>
+          </div>
+          <div class="meta-card">
+            <span>P0 能力</span>
+            <strong>AI + 择日</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section class="panel prototype-shell">
+        <div class="prototype-toolbar">
+          <div>
+            <p class="eyebrow">Visual Preview</p>
+            <h2>多屏 iOS 高保真方向稿</h2>
+          </div>
+          <p>可横向滚动查看，或点击“打开 SVG 原图”查看完整尺寸。</p>
+        </div>
+        <div class="canvas">
+          <img src="./ui-prototype-ios.svg" alt="喜筹 iOS UI 原型图" />
+        </div>
+      </section>
+
+      <section class="flow-grid" aria-label="核心流程">
+        <article class="flow-card">
+          <span class="index">1</span>
+          <h3>AI 总控台</h3>
+          <p>首页集中呈现婚期倒计时、任务推进、预算使用和本周优先事项，降低用户进入产品后的决策成本。</p>
+        </article>
+        <article class="flow-card">
+          <span class="index">2</span>
+          <h3>计划工作台</h3>
+          <p>围绕阶段、任务、预算和采购推进婚礼筹备，任务与采购状态已在 iOS 端接入真实写接口。</p>
+        </article>
+        <article class="flow-card">
+          <span class="index">3</span>
+          <h3>社区 Fork</h3>
+          <p>用户可以把别人分享的婚礼筹备模板 Fork 成自己的计划，同时保护生辰、宾客和支出等隐私信息。</p>
+        </article>
+        <article class="flow-card">
+          <span class="index">4</span>
+          <h3>AI 择日</h3>
+          <p>结合黄历、生辰八字和现实约束输出候选婚期，并可一键应用到当前婚礼计划。</p>
+        </article>
+      </section>
+
+      <section class="notes">
+        <article class="panel note-card">
+          <p class="eyebrow">Design Notes</p>
+          <h2>视觉方向</h2>
+          <ul>
+            <li>整体使用暖白、玫瑰棕、鼠尾草绿和香槟金，保持婚礼感但避免过度甜腻。</li>
+            <li>首页偏“总控台”，计划页偏“执行工具”，社区页偏“灵感杂志”，择日页偏“传统 + 科技”。</li>
+            <li>卡片使用大圆角、柔和阴影和渐变封面，尽量贴近 iOS 消费级产品质感。</li>
+          </ul>
+        </article>
+
+        <article class="panel note-card">
+          <p class="eyebrow">Next Iteration</p>
+          <h2>下一版可补</h2>
+          <ul>
+            <li>AI 创建计划页：表单、语音、文件上传与生成结果确认。</li>
+            <li>预算采购详情页：类目预算、采购平台入口、商品链接和状态跟踪。</li>
+            <li>登录与我的页面：用户档案、收藏、Fork 记录、隐私设置。</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

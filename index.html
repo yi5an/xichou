@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>喜筹 Wedding OS</title>
+    <meta
+      name="description"
+      content="帮助用户从备婚到婚礼落地完成规划、自动跟踪、采购与分享的一体化婚礼筹备平台。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand-lockup">
+          <div class="brand-mark">囍</div>
+          <div>
+            <p class="eyebrow">Wedding OS</p>
+            <h1>喜筹</h1>
+          </div>
+        </div>
+        <nav class="topnav" aria-label="页面导航">
+          <a href="#planner">筹备档案</a>
+          <a href="#timeline">时间线</a>
+          <a href="#tasks">任务清单</a>
+          <a href="#budget">预算采购</a>
+          <a href="#feed">记录分享</a>
+        </nav>
+      </header>
+
+      <section class="hero panel">
+        <div class="hero-copy">
+          <p class="eyebrow">从决定结婚，到婚礼完成后的回顾沉淀</p>
+          <h2>把婚礼筹备变成一条可规划、可追踪、可分享、可采购的完整旅程。</h2>
+          <p class="hero-text">
+            系统会根据婚期自动生成时间线和任务节点，帮助新人管理预算、采购清单和备婚笔记，并把灵感内容沉淀成像小红书一样可分享的婚礼经验流。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#planner">开始筹备</a>
+            <a class="btn btn-secondary" href="#feed">查看灵感墙</a>
+          </div>
+        </div>
+
+        <div class="hero-board">
+          <div class="stat-grid">
+            <article class="stat-card">
+              <span>距离婚礼</span>
+              <strong id="days-to-wedding">-</strong>
+              <small id="wedding-phase">待设置婚期</small>
+            </article>
+            <article class="stat-card">
+              <span>任务推进</span>
+              <strong id="completion-rate">0%</strong>
+              <small id="task-progress-note">0 / 0 已完成</small>
+            </article>
+            <article class="stat-card">
+              <span>预算使用</span>
+              <strong id="budget-usage">¥0</strong>
+              <small id="budget-note">总预算 ¥0</small>
+            </article>
+            <article class="stat-card">
+              <span>记录与分享</span>
+              <strong id="post-count">0</strong>
+              <small id="public-post-note">0 篇公开笔记</small>
+            </article>
+          </div>
+          <div class="hero-spotlight">
+            <div>
+              <p class="eyebrow">自动跟踪看板</p>
+              <h3 id="next-focus-title">先设置婚礼档案</h3>
+            </div>
+            <p id="next-focus-text">
+              输入婚期、预算和城市后，系统会自动为你生成分阶段任务和采购建议。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <main class="content-grid">
+        <section class="panel" id="planner">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">筹备档案</p>
+              <h2>建立你们的婚礼基础信息</h2>
+            </div>
+            <p class="panel-copy">
+              用于驱动时间线、预算建议和采购推荐。后续你也可以随时调整。
+            </p>
+          </div>
+
+          <form class="form-grid" id="planner-form">
+            <label>
+              新人名称
+              <input id="couple-names" name="coupleNames" placeholder="例如：林初 & 周叙" required />
+            </label>
+            <label>
+              婚礼日期
+              <input id="wedding-date" name="weddingDate" type="date" required />
+            </label>
+            <label>
+              婚礼城市
+              <input id="city" name="city" placeholder="例如：上海" />
+            </label>
+            <label>
+              总预算
+              <input id="total-budget" name="totalBudget" type="number" min="0" step="1000" placeholder="180000" />
+            </label>
+            <label>
+              预计宾客数
+              <input id="guest-count" name="guestCount" type="number" min="0" step="1" placeholder="120" />
+            </label>
+            <label>
+              婚礼风格
+              <input id="style-tags" name="styleTags" placeholder="草坪, 电影感, 暖金, 极简" />
+            </label>
+            <label class="full-span">
+              筹备愿景
+              <textarea
+                id="storyline"
+                name="storyline"
+                placeholder="记录你们想要的婚礼氛围、仪式感、最想保留的回忆点。"
+              ></textarea>
+            </label>
+            <div class="form-actions full-span">
+              <button class="btn btn-primary" type="submit">保存婚礼档案</button>
+            </div>
+          </form>
+        </section>
+
+        <aside class="panel side-panel">
+          <div class="panel-header compact">
+            <div>
+              <p class="eyebrow">筹备建议</p>
+              <h2>本周优先事项</h2>
+            </div>
+          </div>
+          <div id="insight-list" class="insight-list"></div>
+
+          <div class="shopping-brief">
+            <div class="panel-header compact">
+              <div>
+                <p class="eyebrow">采购雷达</p>
+                <h3>推荐先关注这些品类</h3>
+              </div>
+            </div>
+            <div id="shopping-brief-list" class="shopping-brief-list"></div>
+          </div>
+        </aside>
+      </main>
+
+      <section class="panel" id="timeline">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">阶段路线</p>
+            <h2>自动生成的婚礼时间线</h2>
+          </div>
+          <p class="panel-copy">
+            按婚期倒排关键节点，让你从确定方向到最后彩排都有明确节奏。
+          </p>
+        </div>
+        <div id="timeline-grid" class="timeline-grid"></div>
+      </section>
+
+      <section class="panel" id="tasks">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">执行清单</p>
+            <h2>任务自动跟踪 + 自定义补充</h2>
+          </div>
+          <div class="inline-tools">
+            <label class="filter-select">
+              查看
+              <select id="task-filter">
+                <option value="all">全部任务</option>
+                <option value="pending">未完成</option>
+                <option value="upcoming">14 天内</option>
+                <option value="overdue">已逾期</option>
+                <option value="completed">已完成</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div id="task-summary" class="summary-row"></div>
+
+        <form class="inline-form" id="task-form">
+          <input id="task-title" name="title" placeholder="补充一个自定义事项，例如：和父母确认桌数" required />
+          <input id="task-due-date" name="dueDate" type="date" required />
+          <input id="task-category" name="category" placeholder="分类，例如：宾客 / 流程 / 采购" />
+          <button class="btn btn-primary" type="submit">添加任务</button>
+        </form>
+
+        <div id="task-list" class="task-list"></div>
+      </section>
+
+      <section class="dual-grid">
+        <section class="panel" id="budget">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">预算管理</p>
+              <h2>按品类跟踪每一笔花费</h2>
+            </div>
+            <div class="inline-tools">
+              <button class="btn btn-secondary" id="reset-budget" type="button">按总预算重置建议</button>
+            </div>
+          </div>
+
+          <div class="budget-overview">
+            <div class="budget-metric">
+              <span>总预算</span>
+              <strong id="budget-total">¥0</strong>
+            </div>
+            <div class="budget-metric">
+              <span>已花费</span>
+              <strong id="budget-spent">¥0</strong>
+            </div>
+            <div class="budget-metric">
+              <span>剩余预算</span>
+              <strong id="budget-remaining">¥0</strong>
+            </div>
+          </div>
+
+          <div class="progress-track">
+            <span id="budget-progress-bar"></span>
+          </div>
+
+          <div id="budget-list" class="budget-list"></div>
+
+          <form class="inline-form" id="budget-form">
+            <input id="budget-name" name="name" placeholder="新增预算类目，例如：伴手礼升级" required />
+            <input id="budget-planned" name="planned" type="number" min="0" step="100" placeholder="计划金额" required />
+            <input id="budget-spent-input" name="spent" type="number" min="0" step="100" placeholder="已花金额" />
+            <button class="btn btn-primary" type="submit">新增预算项</button>
+          </form>
+        </section>
+
+        <section class="panel" id="marketplace">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">采购平台</p>
+              <h2>把灵感清单变成采购动作</h2>
+            </div>
+            <p class="panel-copy">
+              按平台聚合婚礼相关商品与服务入口，并同步到采购清单中持续跟踪。
+            </p>
+          </div>
+
+          <div class="summary-row" id="marketplace-summary"></div>
+
+          <div class="filters">
+            <label class="filter-select">
+              平台
+              <select id="platform-filter">
+                <option value="all">全部平台</option>
+                <option value="淘宝">淘宝</option>
+                <option value="天猫">天猫</option>
+                <option value="京东">京东</option>
+                <option value="1688">1688</option>
+                <option value="小红书">小红书</option>
+              </select>
+            </label>
+            <label class="filter-select">
+              品类
+              <select id="category-filter">
+                <option value="all">全部品类</option>
+                <option value="礼服">礼服</option>
+                <option value="场地布置">场地布置</option>
+                <option value="喜糖伴手礼">喜糖伴手礼</option>
+                <option value="珠宝">珠宝</option>
+                <option value="婚房布置">婚房布置</option>
+                <option value="请柬纸品">请柬纸品</option>
+              </select>
+            </label>
+          </div>
+
+          <div id="marketplace-grid" class="marketplace-grid"></div>
+        </section>
+      </section>
+
+      <section class="panel" id="feed">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">记录与分享</p>
+            <h2>像小红书一样沉淀备婚灵感与经验</h2>
+          </div>
+          <p class="panel-copy">
+            可以把内容设为私密记录，也可以公开分享给其他备婚用户，形成经验社区。
+          </p>
+        </div>
+
+        <form class="form-grid" id="post-form">
+          <label>
+            标题
+            <input id="post-title" name="title" placeholder="例如：试纱第一天的 3 个决定" required />
+          </label>
+          <label>
+            情绪标签
+            <select id="post-mood" name="mood">
+              <option value="轻盈">轻盈</option>
+              <option value="雀跃">雀跃</option>
+              <option value="治愈">治愈</option>
+              <option value="克制">克制</option>
+            </select>
+          </label>
+          <label>
+            内容标签
+            <input id="post-tags" name="tags" placeholder="礼服, 场地, 预算, 备婚日记" />
+          </label>
+          <label>
+            发布方式
+            <select id="post-visibility" name="visibility">
+              <option value="public">公开分享</option>
+              <option value="private">仅自己可见</option>
+            </select>
+          </label>
+          <label class="full-span">
+            笔记内容
+            <textarea
+              id="post-body"
+              name="body"
+              placeholder="记录你的选品心得、预算对比、避坑经验、婚礼灵感和当天流程感受。"
+              required
+            ></textarea>
+          </label>
+          <div class="form-actions full-span">
+            <button class="btn btn-primary" type="submit">发布笔记</button>
+          </div>
+        </form>
+
+        <div id="post-grid" class="post-grid"></div>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

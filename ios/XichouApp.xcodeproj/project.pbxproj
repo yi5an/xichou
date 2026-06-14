@@ -1,0 +1,553 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		051C23D3A750F55E2A47DC6E /* PlanWorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 098FAB2D4C02B899564AA75A /* PlanWorkspaceView.swift */; };
+		22C9F0876E521A301ADAF480 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA1197B095A960EA05808152 /* Assets.xcassets */; };
+		273C1E77438DE6D794997075 /* CommunityViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FE2401B06B8D0367A995265 /* CommunityViewModel.swift */; };
+		2942BCD1C3D3E13C1F5EC591 /* CommunityForkSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A843D72A895FB0E509A86320 /* CommunityForkSheet.swift */; };
+		29C3D3787A92EA1E3FF9079C /* CommunityModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EED365A58381B007250F9B9 /* CommunityModels.swift */; };
+		39D5FE6531AA6D1551A2A7BA /* XichouApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95EF993F8D6CDFB8980DDCD1 /* XichouApp.swift */; };
+		46DCC75179BC2311C3B68B64 /* PresentationAdapters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F3185FB319DCDA0E35D621C /* PresentationAdapters.swift */; };
+		471BAE4B983931E435EAED7C /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40208F45D8CB08A971BEA13F /* HomeView.swift */; };
+		5F68FA5A2B21E70006D3F5FB /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2406CDE802DBD0C6E94D289 /* DesignSystem.swift */; };
+		65F47BB054897A3389824318 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = C37ABAD9C28B7B9EE7837608 /* Color+Hex.swift */; };
+		68BEC872AC83422C93DAA312 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F86999EC673AD4AF973669C /* ProfileView.swift */; };
+		8E885FD69D0E59FE07D29257 /* CommunityTemplateDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CE246DDF220EEF2FC90EB81 /* CommunityTemplateDetailView.swift */; };
+		9BE287CB9FDFE1C5A68CC856 /* AICreatePlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63AC0699DC0B926538D9244C /* AICreatePlanView.swift */; };
+		9EE9863032C62D3A780AF8CB /* WeddingPreviewData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82BDF6B7900D3140E0320EC3 /* WeddingPreviewData.swift */; };
+		A9A603268F09F79816353DE9 /* WeddingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4DEC2A0D1AEAD24648CEB9 /* WeddingStore.swift */; };
+		B74719AD70BE80FB3EC55CA4 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 221C7D6C9A4714EBE59F69AF /* AppModel.swift */; };
+		C4F5BCE3EF4FDFA1C5D09286 /* LocalWeddingPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6928F3BE20508677C647A285 /* LocalWeddingPersistence.swift */; };
+		C74F0C9B6D600650610AFA03 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C0E88E74BA27B6275A16644 /* APIClient.swift */; };
+		C90B720C06C1CD64407A8781 /* WeddingRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59894C22B9D38D4789250129 /* WeddingRepository.swift */; };
+		D17E9584CA23C147494803E2 /* BudgetCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26AD8FA4CC3A3AE2714E046B /* BudgetCenterView.swift */; };
+		E312DD1A9644E835882EE339 /* WeddingModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AD0464DD58551D7818CD7B5 /* WeddingModels.swift */; };
+		E48672C52DE1485B2DA4BE63 /* WeddingDTOs.swift in Sources */ = {isa = PBXBuildFile; fileRef = C29CC7DE21B7EEDB9FC26921 /* WeddingDTOs.swift */; };
+		EBEB49923936AA51ABA8B878 /* CommunityHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8DB48AFE63C7DAFD6D6ADA6 /* CommunityHomeView.swift */; };
+		ED6D1571408CD44189125120 /* AlmanacPlannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C936D9529866AB8056F8C35 /* AlmanacPlannerView.swift */; };
+		FA2EB16DC2E254AA8FB4F1D0 /* AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F52A0BE489FE878CC8E279E /* AppRootView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		098FAB2D4C02B899564AA75A /* PlanWorkspaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanWorkspaceView.swift; sourceTree = "<group>"; };
+		0F3185FB319DCDA0E35D621C /* PresentationAdapters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresentationAdapters.swift; sourceTree = "<group>"; };
+		1CE246DDF220EEF2FC90EB81 /* CommunityTemplateDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunityTemplateDetailView.swift; sourceTree = "<group>"; };
+		221C7D6C9A4714EBE59F69AF /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		26AD8FA4CC3A3AE2714E046B /* BudgetCenterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetCenterView.swift; sourceTree = "<group>"; };
+		2F52A0BE489FE878CC8E279E /* AppRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRootView.swift; sourceTree = "<group>"; };
+		40208F45D8CB08A971BEA13F /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		4C936D9529866AB8056F8C35 /* AlmanacPlannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlmanacPlannerView.swift; sourceTree = "<group>"; };
+		4FE2401B06B8D0367A995265 /* CommunityViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunityViewModel.swift; sourceTree = "<group>"; };
+		59894C22B9D38D4789250129 /* WeddingRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeddingRepository.swift; sourceTree = "<group>"; };
+		5EED365A58381B007250F9B9 /* CommunityModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunityModels.swift; sourceTree = "<group>"; };
+		63AC0699DC0B926538D9244C /* AICreatePlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AICreatePlanView.swift; sourceTree = "<group>"; };
+		6928F3BE20508677C647A285 /* LocalWeddingPersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalWeddingPersistence.swift; sourceTree = "<group>"; };
+		7AD0464DD58551D7818CD7B5 /* WeddingModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeddingModels.swift; sourceTree = "<group>"; };
+		7B4DEC2A0D1AEAD24648CEB9 /* WeddingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeddingStore.swift; sourceTree = "<group>"; };
+		82BDF6B7900D3140E0320EC3 /* WeddingPreviewData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeddingPreviewData.swift; sourceTree = "<group>"; };
+		8C0E88E74BA27B6275A16644 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		95EF993F8D6CDFB8980DDCD1 /* XichouApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XichouApp.swift; sourceTree = "<group>"; };
+		9F86999EC673AD4AF973669C /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		A843D72A895FB0E509A86320 /* CommunityForkSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunityForkSheet.swift; sourceTree = "<group>"; };
+		AA1197B095A960EA05808152 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C2406CDE802DBD0C6E94D289 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		C29CC7DE21B7EEDB9FC26921 /* WeddingDTOs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeddingDTOs.swift; sourceTree = "<group>"; };
+		C37ABAD9C28B7B9EE7837608 /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
+		DFAF939915BB12D76F1AC1E7 /* XichouApp.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = XichouApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F8DB48AFE63C7DAFD6D6ADA6 /* CommunityHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunityHomeView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		03639D1B960CB5B50BAF8F8F /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				8C0E88E74BA27B6275A16644 /* APIClient.swift */,
+				C29CC7DE21B7EEDB9FC26921 /* WeddingDTOs.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		2331026BE8AE1C5615108BDA /* PreviewData */ = {
+			isa = PBXGroup;
+			children = (
+				82BDF6B7900D3140E0320EC3 /* WeddingPreviewData.swift */,
+			);
+			path = PreviewData;
+			sourceTree = "<group>";
+		};
+		27B116BAA06EAF68CD5DF6C1 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				221C7D6C9A4714EBE59F69AF /* AppModel.swift */,
+				6928F3BE20508677C647A285 /* LocalWeddingPersistence.swift */,
+				59894C22B9D38D4789250129 /* WeddingRepository.swift */,
+				7B4DEC2A0D1AEAD24648CEB9 /* WeddingStore.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		433B1138D6B31814D6173B7E /* Plan */ = {
+			isa = PBXGroup;
+			children = (
+				098FAB2D4C02B899564AA75A /* PlanWorkspaceView.swift */,
+			);
+			path = Plan;
+			sourceTree = "<group>";
+		};
+		443642B11047A485A423FABF /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				7AD0464DD58551D7818CD7B5 /* WeddingModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		46D9CEACE6A29A6900FB7994 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				2F52A0BE489FE878CC8E279E /* AppRootView.swift */,
+				95EF993F8D6CDFB8980DDCD1 /* XichouApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7CF3DACBE974131000E9729E /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				40208F45D8CB08A971BEA13F /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		90121E20B2BC3215906E9495 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DFAF939915BB12D76F1AC1E7 /* XichouApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		907FFF3B12D379C27A2CB924 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AA1197B095A960EA05808152 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		9B1799B95EBC87D1FC9CFF1F = {
+			isa = PBXGroup;
+			children = (
+				A1CACBAD4140CA6775EB5BD5 /* XichouApp */,
+				90121E20B2BC3215906E9495 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1CACBAD4140CA6775EB5BD5 /* XichouApp */ = {
+			isa = PBXGroup;
+			children = (
+				46D9CEACE6A29A6900FB7994 /* App */,
+				F3B0E729B783548FBB142BD2 /* Features */,
+				443642B11047A485A423FABF /* Models */,
+				03639D1B960CB5B50BAF8F8F /* Networking */,
+				2331026BE8AE1C5615108BDA /* PreviewData */,
+				907FFF3B12D379C27A2CB924 /* Resources */,
+				CA874D368C5D16960FC97247 /* Shared */,
+				27B116BAA06EAF68CD5DF6C1 /* Support */,
+			);
+			path = XichouApp;
+			sourceTree = "<group>";
+		};
+		A4BBE258A8342EC02CF85C1B /* Almanac */ = {
+			isa = PBXGroup;
+			children = (
+				4C936D9529866AB8056F8C35 /* AlmanacPlannerView.swift */,
+			);
+			path = Almanac;
+			sourceTree = "<group>";
+		};
+		AE4F12EEA5201AF7D57E20FD /* Community */ = {
+			isa = PBXGroup;
+			children = (
+				C37ABAD9C28B7B9EE7837608 /* Color+Hex.swift */,
+				A843D72A895FB0E509A86320 /* CommunityForkSheet.swift */,
+				F8DB48AFE63C7DAFD6D6ADA6 /* CommunityHomeView.swift */,
+				5EED365A58381B007250F9B9 /* CommunityModels.swift */,
+				1CE246DDF220EEF2FC90EB81 /* CommunityTemplateDetailView.swift */,
+				4FE2401B06B8D0367A995265 /* CommunityViewModel.swift */,
+			);
+			path = Community;
+			sourceTree = "<group>";
+		};
+		C61B7D10F981BACE832FF519 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				9F86999EC673AD4AF973669C /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		CA874D368C5D16960FC97247 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				C2406CDE802DBD0C6E94D289 /* DesignSystem.swift */,
+				0F3185FB319DCDA0E35D621C /* PresentationAdapters.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		CAE949C9C6F3BDB27989C3F5 /* Budget */ = {
+			isa = PBXGroup;
+			children = (
+				26AD8FA4CC3A3AE2714E046B /* BudgetCenterView.swift */,
+			);
+			path = Budget;
+			sourceTree = "<group>";
+		};
+		E77EBDC852CCCBFF92B400EB /* AICreate */ = {
+			isa = PBXGroup;
+			children = (
+				63AC0699DC0B926538D9244C /* AICreatePlanView.swift */,
+			);
+			path = AICreate;
+			sourceTree = "<group>";
+		};
+		F3B0E729B783548FBB142BD2 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				E77EBDC852CCCBFF92B400EB /* AICreate */,
+				A4BBE258A8342EC02CF85C1B /* Almanac */,
+				CAE949C9C6F3BDB27989C3F5 /* Budget */,
+				AE4F12EEA5201AF7D57E20FD /* Community */,
+				7CF3DACBE974131000E9729E /* Home */,
+				433B1138D6B31814D6173B7E /* Plan */,
+				C61B7D10F981BACE832FF519 /* Profile */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F904D2E4B1B66817F66E4F5F /* XichouApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB0DFE200AC0D3E2C6A7996C /* Build configuration list for PBXNativeTarget "XichouApp" */;
+			buildPhases = (
+				06D50EF5DA30B719673F62E5 /* Sources */,
+				0348B1114EB7486312D2D34B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = XichouApp;
+			packageProductDependencies = (
+			);
+			productName = XichouApp;
+			productReference = DFAF939915BB12D76F1AC1E7 /* XichouApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		12259BEB759067A2BB5C7230 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					F904D2E4B1B66817F66E4F5F = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 39F1F18655B1E6E5312E8029 /* Build configuration list for PBXProject "XichouApp" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 9B1799B95EBC87D1FC9CFF1F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 90121E20B2BC3215906E9495 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F904D2E4B1B66817F66E4F5F /* XichouApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0348B1114EB7486312D2D34B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22C9F0876E521A301ADAF480 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		06D50EF5DA30B719673F62E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9BE287CB9FDFE1C5A68CC856 /* AICreatePlanView.swift in Sources */,
+				C74F0C9B6D600650610AFA03 /* APIClient.swift in Sources */,
+				ED6D1571408CD44189125120 /* AlmanacPlannerView.swift in Sources */,
+				B74719AD70BE80FB3EC55CA4 /* AppModel.swift in Sources */,
+				FA2EB16DC2E254AA8FB4F1D0 /* AppRootView.swift in Sources */,
+				D17E9584CA23C147494803E2 /* BudgetCenterView.swift in Sources */,
+				65F47BB054897A3389824318 /* Color+Hex.swift in Sources */,
+				2942BCD1C3D3E13C1F5EC591 /* CommunityForkSheet.swift in Sources */,
+				EBEB49923936AA51ABA8B878 /* CommunityHomeView.swift in Sources */,
+				29C3D3787A92EA1E3FF9079C /* CommunityModels.swift in Sources */,
+				8E885FD69D0E59FE07D29257 /* CommunityTemplateDetailView.swift in Sources */,
+				273C1E77438DE6D794997075 /* CommunityViewModel.swift in Sources */,
+				5F68FA5A2B21E70006D3F5FB /* DesignSystem.swift in Sources */,
+				471BAE4B983931E435EAED7C /* HomeView.swift in Sources */,
+				C4F5BCE3EF4FDFA1C5D09286 /* LocalWeddingPersistence.swift in Sources */,
+				051C23D3A750F55E2A47DC6E /* PlanWorkspaceView.swift in Sources */,
+				46DCC75179BC2311C3B68B64 /* PresentationAdapters.swift in Sources */,
+				68BEC872AC83422C93DAA312 /* ProfileView.swift in Sources */,
+				E48672C52DE1485B2DA4BE63 /* WeddingDTOs.swift in Sources */,
+				E312DD1A9644E835882EE339 /* WeddingModels.swift in Sources */,
+				9EE9863032C62D3A780AF8CB /* WeddingPreviewData.swift in Sources */,
+				C90B720C06C1CD64407A8781 /* WeddingRepository.swift in Sources */,
+				A9A603268F09F79816353DE9 /* WeddingStore.swift in Sources */,
+				39D5FE6531AA6D1551A2A7BA /* XichouApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3EBAAAB3940E928B815E39D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_KEY_CFBundleName = XichouApp;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.xichou.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		84D0930249FCDC6A7CB86146 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_KEY_CFBundleName = XichouApp;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.xichou.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DA470F1478E5391C287259AF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "喜筹";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = (
+					UIInterfaceOrientationPortrait,
+					UIInterfaceOrientationLandscapeLeft,
+					UIInterfaceOrientationLandscapeRight,
+				);
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = (
+					UIInterfaceOrientationPortrait,
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = XichouApp;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F42A1EF1E49ED9689EC1B068 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "喜筹";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = (
+					UIInterfaceOrientationPortrait,
+					UIInterfaceOrientationLandscapeLeft,
+					UIInterfaceOrientationLandscapeRight,
+				);
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = (
+					UIInterfaceOrientationPortrait,
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = XichouApp;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		39F1F18655B1E6E5312E8029 /* Build configuration list for PBXProject "XichouApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DA470F1478E5391C287259AF /* Debug */,
+				F42A1EF1E49ED9689EC1B068 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CB0DFE200AC0D3E2C6A7996C /* Build configuration list for PBXNativeTarget "XichouApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3EBAAAB3940E928B815E39D7 /* Debug */,
+				84D0930249FCDC6A7CB86146 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 12259BEB759067A2BB5C7230 /* Project object */;
+}
